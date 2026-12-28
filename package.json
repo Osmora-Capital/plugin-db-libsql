@@ -1,0 +1,27 @@
+{
+	"name": "@osmoramails/plugin-db-libsql",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./driver": "./src/driver.ts"
+	},
+	"osmoramails": {
+		"id": "db-libsql",
+		"name": "libSQL / Turso",
+		"description": "libSQL and Turso databases.",
+		"kind": "database",
+		"driver": "libsql",
+		"legacy": true,
+		"requires": [],
+		"osmoramails": ">=0.1.0",
+		"capabilities": [],
+		"repository": "Osmora-Capital/plugin-db-libsql"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*",
+		"@libsql/client": "^0.18.0"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
